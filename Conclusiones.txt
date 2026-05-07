@@ -1,0 +1,11 @@
+HALLAZGOS Y CONCLUSIONES DEL EJERCICIO
+
+EJERCICIO E2E (SauceDemo):
+- Se logró automatizar el flujo completo desde el login hasta la confirmación de compra.
+- Se utilizaron selectores basados en atributos "data-test", lo que garantiza que las pruebas sean robustas frente a cambios de diseño en la UI.
+- Hallazgo: El sitio es altamente estable para automatización, aunque se detectaron llamadas a servicios externos de monitoreo que arrojan errores 401, los cuales no bloquean el flujo principal de negocio.
+
+EJERCICIO APIS (PetStore):
+- Se validó con éxito el ciclo CRUD de una mascota utilizando encadenamiento de peticiones (Request Chaining).
+- Se implementó la generación de IDs dinámicos para evitar colisiones de datos durante ejecuciones paralelas.
+- Conclusión: El uso de Cypress para pruebas de API permite una integración fluida con los tests de interfaz, facilitando el mantenimiento del código en un solo framework.
